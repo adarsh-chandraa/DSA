@@ -8,7 +8,7 @@ public:
         return inc||exc;
     }
     bool solveMemo(int index,int tar,vector<int>&nums,vector<vector<int>>&dp){
-        if(index==0) return nums[0] == tar;
+       // if(index==0) return nums[0] == tar;
         if(tar == 0) return true;
         if(tar<0 || index <0) return false;
         if(dp[index][tar]!= -1) return dp[index][tar];
