@@ -10,8 +10,11 @@ public:
             int val = it[0];
             int idx = mp[val];
             nums[idx]  = it[1];
-            mp.erase(val);
+            mp.erase(val); // if we rase the key then it will erase the value as well 
             mp[it[1]] = idx;
+        }
+        for(auto it:mp){
+            cout<<it.first<<"->"<<it.second<<"\n";
         }
        return nums;
     }
