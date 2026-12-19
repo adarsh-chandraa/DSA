@@ -15,7 +15,6 @@ public:
                 return true;
             }
         }
-        // s still has characters left after all words have been traversed
         return false;
     }
 };
